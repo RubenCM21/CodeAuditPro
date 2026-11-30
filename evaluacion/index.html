@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+<html data-base="../" lang="es">
+<head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Ruben Alcides Condori Mamani" name="author"/>
+<meta content="CodeAudit Pro: fundamentos, arquitectura y guía de análisis de código fuente con tres modalidades." name="description"/>
+<title>Evaluación · CodeAudit Pro</title>
+<link href="../assets/brand.svg" rel="icon" type="image/svg+xml"/>
+<link href="../assets/site.css" rel="stylesheet"/>
+<script defer="" src="../config/enlaces.js"></script><script defer="" src="../assets/site.js"></script>
+</head>
+<body><header class="site-header"><div class="header-in">
+<a class="brand" href="../index.html"><span class="brand-mark">&lt;/&gt;</span>CodeAudit <em>Pro</em></a>
+<button aria-expanded="false" aria-label="Mostrar navegación" class="menu-toggle" type="button">☰</button>
+<nav class="site-nav"><a class="" href="../index.html">Inicio</a>
+<a class="" href="../fundamentos/">Fundamentos</a>
+<a class="" href="../arquitectura/">Arquitectura</a>
+<a class="" href="../guia/">Guía</a>
+<a class="active" href="../evaluacion/">Evaluación</a>
+<a class="" href="../referencias/">Fuentes</a></nav>
+</div></header><div class="page-hero"><div class="shell"><div class="breadcrumb"><a href="../index.html">Inicio</a> / Resultados</div><div class="kicker" style="margin-top:18px">Resultados</div><h1>Evaluación y límites</h1><p>Una guía breve para distinguir hallazgos confirmados, riesgos potenciales, propuestas de IA y validación real.</p></div></div><main class="shell article-layout"><aside class="side-toc"><b>En esta página</b><a href="#criterios">Estados</a><a href="#evidencia">Evidencia</a><a href="#alcance">Límites</a><a href="#validacion">Validación</a><a href="#conclusiones">Conclusiones</a></aside><div class="article">
+<section id="criterios"><div class="kicker">01 · Evaluación</div><h2>Cómo interpretar los resultados</h2><p>Las tres modalidades pueden coincidir o discrepar. La coincidencia no garantiza que un hallazgo sea correcto: una IA externa puede repetir un error propuesto por el motor local.</p><div class="table-scroll"><table><thead><tr><th>Estado</th><th>Interpretación</th></tr></thead><tbody><tr><td>Confirmado</td><td>La evidencia respalda el hallazgo dentro de un alcance definido.</td></tr><tr><td>Potencial</td><td>Falta comprobar que se alcance la condición de fallo.</td></tr><tr><td>Cuestionado</td><td>La revisión externa o humana discrepa de la regla.</td></tr><tr><td>Adicional</td><td>La IA identifica otra observación que necesita verificación.</td></tr></tbody></table></div></section>
+<section id="evidencia"><div class="kicker">02 · Evidencia</div><h2>Un hallazgo útil necesita contexto</h2><div class="columns-3"><div class="surface panel"><div class="icon-tile">1</div><h3>Ubicación</h3><p>Línea, fragmento y regla responsable.</p></div><div class="surface panel"><div class="icon-tile purple">2</div><h3>Riesgo</h3><p>Precondición e impacto del problema.</p></div><div class="surface panel"><div class="icon-tile green">3</div><h3>Mejora</h3><p>Corrección sugerida y pruebas pendientes.</p></div></div></section>
+<section id="alcance"><div class="kicker">03 · Alcance real</div><h2>Qué se puede y qué no se puede afirmar</h2><div class="table-scroll"><table><thead><tr><th>Puede ayudar</th><th>No garantiza</th></tr></thead><tbody><tr><td>Encontrar patrones de riesgo y calidad.</td><td>Detectar todos los fallos de un programa desconocido.</td></tr><tr><td>Mostrar señales compatibles con ayuda de IA.</td><td>Determinar el autor o un porcentaje real de generación.</td></tr><tr><td>Proponer borradores de reparación.</td><td>Que el código corregido sea correcto sin pruebas.</td></tr><tr><td>Comparar motor, prompts y API.</td><td>Coincidencia de diagnósticos entre todos los proveedores.</td></tr></tbody></table></div></section>
+<section id="validacion"><div class="kicker">04 · Validación</div><h2>Pruebas y lectura crítica</h2><p>El motor fue sometido a pruebas automatizadas durante el desarrollo. Las verificaciones en Python y JavaScript comprueban ejemplos, reglas y algunas contrapruebas. <strong>Eso no equivale a medir precisión general en proyectos reales.</strong></p><p>Una evaluación más completa requiere programas con defectos conocidos, versiones correctas, muestras humanas y generadas con procedencia conocida, y pruebas de falsos positivos. NIST SARD es una referencia relevante para conjuntos de programas con debilidades registradas. <a href="../referencias/#ref11">[11]</a></p><div class="callout"><span class="mark">!</span><div><b>La decisión final es humana</b><br/>Antes de aceptar cambios sugeridos por IA, revisa las pruebas, el contrato de datos y el comportamiento esperado del programa.</div></div></section>
+<section id="conclusiones"><div class="kicker">05 · Cierre</div><h2>Conclusiones</h2><ul class="list-clean"><li>El análisis local es reproducible para las reglas cubiertas y no exige una API.</li><li>Los prompts facilitan una segunda revisión con diferentes modelos.</li><li>El modo híbrido ofrece explicaciones y correcciones más extensas, pero exige verificar sus respuestas.</li><li>La calidad de una auditoría depende de evidencias y contrapruebas, no solo de contar alertas.</li></ul></section>
+</div></main>
+<footer class="footer"><div class="shell"><div><strong>CodeAudit Pro</strong><div>Ruben Alcides Condori Mamani · UNI, FIIS · SI806U · 2026</div><div>Docente: Carlos Alberto Janjachi Toribio</div></div><div class="footer-links"><a href="../fundamentos/">Fundamentos</a><a href="../guia/">Guía</a></div></div></footer></body></html>
