@@ -1,29 +1,32 @@
-# CodeAudit Pro · Artículo web independiente
+# CodeAudit Pro — Artículo técnico
 
-Sitio de lectura técnica sobre la herramienta CodeAudit Pro. **Este repositorio contiene solamente el blog**, sin el motor ni los archivos de la aplicación.
-
-## Enlaces de la solución
-
-- [Probar la aplicación](https://rubencm21.github.io/CodeAudit-Pro/)
-- [Consultar el repositorio de la aplicación](https://github.com/RubenCM21/CodeAudit-Pro)
+Este repositorio contiene **únicamente el artículo web**, separado de la aplicación CodeAudit Pro. Las páginas explican sus fundamentos, arquitectura, métodos de análisis, uso y evaluación documentada.
 
 ## Contenido
 
-- `index.html`: portada, introducción, problema, modalidades, arquitectura y ejemplo.
-- `fundamentos/`: marco teórico, objetivos, errores, indicios de IA y malas prácticas.
-- `arquitectura/`: componentes y flujos internos.
-- `guia/`: acceso, clonación, ejecución local y uso de cada modalidad.
-- `evaluacion/`: alcance, validación y conclusiones.
-- `referencias/`: fuentes técnicas externas.
-- `assets/`: estilos, navegación y diagramas SVG.
-- `config/enlaces.js`: enlaces de la aplicación y del repositorio.
+- `index.html`: portada, introducción y panorama de la propuesta.
+- `fundamentos/`: marco teórico de procedencia mediante IA, errores, seguridad, calidad y análisis estático.
+- `arquitectura/`: componentes, proceso interno, modalidades y correcciones supervisadas.
+- `guia/`: acceso a la aplicación, clonación y ejecución local, consola, prompts, API y Ollama.
+- `evaluacion/`: resultados reportados en el proyecto, alcances, falsas alarmas y conclusiones.
+- `referencias/`: documentación oficial y bibliografía externa.
+- `assets/`: diseño, navegación y diagramas SVG editables.
 
-## Ver localmente
+## Acceso a la solución
+
+- [Usar CodeAudit Pro](https://rubencm21.github.io/CodeAudit-Pro/)
+- [Repositorio de la aplicación](https://github.com/RubenCM21/CodeAudit-Pro)
+
+## Cómo publicar este blog en un repositorio independiente
+
+Sube **el contenido de esta carpeta a la raíz** del repositorio del artículo, con `index.html` en el nivel principal. Activa GitHub Pages desde la rama `main` y la carpeta `/ (root)`. No hay paso de compilación ni dependencias de Node.js.
+
+Para visualizar una copia local puedes ejecutar:
 
 ```bash
 python -m http.server 8000
 ```
 
-Abrir `http://localhost:8000/`. Para GitHub Pages, colocar todos los archivos en la raíz del repositorio del blog y seleccionar la rama y carpeta raíz correspondientes en Settings → Pages.
+Abre `http://localhost:8000/`. Esto **solo muestra el artículo**: el análisis de código se realiza en el repositorio independiente de la aplicación.
 
-Autor: **Ruben Alcides Condori Mamani** · Escuela Profesional de Ingeniería de Sistemas, Facultad de Ingeniería Industrial y de Sistemas, Universidad Nacional de Ingeniería.
+Autor: **Ruben Alcides Condori Mamani**. Escuela Profesional de Ingeniería de Sistemas, Facultad de Ingeniería Industrial y de Sistemas, Universidad Nacional de Ingeniería. Curso SI806U.
